@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190526840959",
+    "project_id": "manekelsa-77cc3",
+    "storage_bucket": "manekelsa-77cc3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190526840959:android:25e35fba8630640869df4a",
+        "android_client_info": {
+          "package_name": "com.example.manekelsa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXS2t6K_-1mIS4dAw2uHPsOKY8ShJzDbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

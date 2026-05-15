@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:background="#E8F5E9">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:padding="24dp">
+
+        <!-- NAME -->
+
+        <TextView
+            android:id="@+id/txtProfileName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Worker Name"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"/>
+
+        <!-- SKILL -->
+
+        <TextView
+            android:id="@+id/txtProfileSkill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Skill"
+            android:textSize="18sp"
+            android:layout_marginTop="25dp"/>
+
+        <!-- AREA -->
+
+        <TextView
+            android:id="@+id/txtProfileArea"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Area"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <!-- RATE -->
+
+        <TextView
+            android:id="@+id/txtProfileRate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rate"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <!-- CALL -->
+
+        <Button
+            android:id="@+id/btnCall"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Call Worker"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2E7D32"
+            android:layout_marginTop="40dp"/>
+
+        <!-- THUMBS -->
+
+        <Button
+            android:id="@+id/btnThumbs"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="👍 Give Thumbs Up"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#388E3C"
+            android:layout_marginTop="18dp"/>
+
+        <!-- BUSY -->
+
+        <Button
+            android:id="@+id/btnBusy"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Mark Worker Busy"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginTop="18dp"/>
+
+        <!-- DELETE -->
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Delete Worker"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#616161"
+            android:layout_marginTop="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
